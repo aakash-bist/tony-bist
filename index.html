@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Premium 3D scroll animation experience">
+    <title>3D Scroll Animation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-ring">
+                <div class="loader-ring-inner"></div>
+            </div>
+            <div class="loader-text">
+                <span class="loader-percentage">0</span>%
+            </div>
+            <p class="loader-hint">Loading experience...</p>
+        </div>
+    </div>
+
+    <!-- Main Canvas Container -->
+    <div id="canvas-container" class="canvas-container">
+        <canvas id="animation-canvas"></canvas>
+        
+        <!-- Subtle Depth Overlay -->
+        <div class="depth-overlay"></div>
+        
+        <!-- Scroll Indicator -->
+        <div id="scroll-indicator" class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </div>
+
+    <!-- Scroll Spacer - Creates scrollable area -->
+    <div id="scroll-spacer" class="scroll-spacer"></div>
+
+    <!-- Progress Bar -->
+    <div id="progress-bar" class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+    </div>
+
+    <script src="scroll-animation.js"></script>
+</body>
+</html>
